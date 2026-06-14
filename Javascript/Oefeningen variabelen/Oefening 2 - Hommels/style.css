@@ -1,40 +1,53 @@
 :root{
-    --kleurA: rgb(0, 0, 0);
-    --kleurB: #e8fa75;
-    --kleurC: #fa3e25;
+    --kleurA: rgb(238, 228, 42);
+    --kleurB: #f1b025;
+    --kleurC: #711407;
+    --kleurD: #fdf6a4;
 }
 
 html{
-    background-color: var(--kleurB);
-    color: var(--kleurA);
+    background-color: var(--kleurD);
+    color: var(--kleurC);
 }
 
 h1,h2,h3,h4,h5 {
     color:var(--kleurC)
 }
 
-table{
-    border-collapse: collapse;
-}
-
-table,tr{
-    border: 1px solid var(--kleurA)
-}
-
 .content{
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     flex-direction: row;
     gap: 10px;
 }
 
-img{
-    width: 600px;;
-    border-radius: 10%;
-    border: 2px double var(--kleurC)
+.content > div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
 }
 
-.focus{
+.content > div:nth-child(even){
     background-color: var(--kleurA);
-    color: var(--kleurB);
+    color: var(--kleurC);
+}
+.content > div:nth-child(odd){
+    background-color: var(--kleurB);
+    color: var(--kleurA);
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px
+}
+
+.content > div:nth-child(even) > img{
+    border: 20px solid var(--kleurB)
+}
+.content > div:nth-child(odd) > img{
+    border: 20px solid var(--kleurA)
 }
