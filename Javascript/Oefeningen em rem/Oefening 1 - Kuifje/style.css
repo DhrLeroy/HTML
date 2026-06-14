@@ -1,0 +1,94 @@
+:root{
+    --groen: #48d706;
+    --groen_licht: #b7f799;
+    --groen_donker: #2f7110;
+    --blauw: #1a6fed;
+    --blauw_licht: #99e7f7;
+    --blauw_donker: #4a2b95;
+    --rood: #f53615;
+    --rood_licht: #f7b5b5;
+    --rood_donker: #a71d04;
+    --geel: #f1f10b;
+    --geel_licht: #f7f799;
+    --geel_donker: #99ad17;
+
+}
+
+.content{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+img{
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.content > div{
+    display: flex;
+    flex-direction: row;
+    border-width: 0.5rem;
+    border-style: solid;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.content span{
+    font-size: 0.75em;
+}
+
+#kuifje{
+    border-color: var(--blauw);
+    background-color: var(--blauw_licht);
+    color: var(--blauw_donker)
+}
+
+span.kuifje{
+    color: var(--blauw);
+}
+
+#kuifje span.kuifje{
+    font-size: 1.5em;
+}
+
+#kuifje img{
+    border: 1rem solid var(--blauw_donker);
+}
+
+#haddock{
+    border-color: var(--rood);
+    background-color: var(--rood_licht);
+    color: var(--rood_donker)
+}
+
+#haddock img{
+    border: 1rem solid var(--rood_donker);
+}
+
+span.haddock{
+    color: var(--rood);
+}
+#haddock span.haddock{
+    font-size: 1.5em;
+}
+
+#bobbie{
+    border-color: var(--groen);
+    background-color: var(--groen_licht);
+    color: var(--groen_donker)
+}
+
+#bobbie img{
+    border: 1rem solid var(--groen_donker);
+}
+
+span.bobbie{
+    color: var(--groen);
+}
+#bobbie span.bobbie{
+    font-size: 1.5em;
+}
