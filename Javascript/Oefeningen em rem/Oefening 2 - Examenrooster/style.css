@@ -1,0 +1,20 @@
+:root{
+    --kleur1: #48d706;
+
+}
+
+thead td{
+    background-color: var(--kleur1);
+}
+
+tbody td:nth-child(1){
+    background-color: var(--kleur1);
+}
+
+.examen{
+    font-size: 1.25em;
+}
+
+.studie{
+    font-size: 0.5em;
+}
