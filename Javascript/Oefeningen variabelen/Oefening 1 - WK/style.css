@@ -1,0 +1,40 @@
+:root{
+    --kleurA: rgb(0, 0, 0);
+    --kleurB: #e8fa75;
+    --kleurC: #fa3e25;
+}
+
+html{
+    background-color: var(--kleurB);
+    color: var(--kleurA);
+}
+
+h1,h2,h3,h4,h5 {
+    color:var(--kleurC)
+}
+
+table{
+    border-collapse: collapse;
+}
+
+table,tr{
+    border: 1px solid var(--kleurA)
+}
+
+.content{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    gap: 10px;
+}
+
+img{
+    width: 600px;;
+    border-radius: 10%;
+    border: 2px double var(--kleurC)
+}
+
+.focus{
+    background-color: var(--kleurA);
+    color: var(--kleurB);
+}
